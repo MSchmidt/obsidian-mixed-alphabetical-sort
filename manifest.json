@@ -1,7 +1,7 @@
 {
   "id": "mixed-alphabetical-sort",
   "name": "Mixed alphabetical sort",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.5.7",
   "description": "Sorts files and folders together alphabetically in the file explorer instead of placing folders first.",
   "author": "MSchmidt",
